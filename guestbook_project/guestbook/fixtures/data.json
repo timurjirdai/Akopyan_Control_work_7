@@ -1,0 +1,74 @@
+[
+{
+    "model": "guestbook.guestbook",
+    "pk": 1,
+    "fields": {
+        "author_name": "author 1",
+        "author_email": "author_1@gmail.com",
+        "text": "text 1",
+        "created_at": "2026-06-06T05:35:32.332Z",
+        "updated_at": "2026-06-06T05:35:32.332Z",
+        "status": "blocked"
+    }
+},
+{
+    "model": "guestbook.guestbook",
+    "pk": 2,
+    "fields": {
+        "author_name": "author 2",
+        "author_email": "author_2@gmail.com",
+        "text": "text 2",
+        "created_at": "2026-06-06T05:35:47.960Z",
+        "updated_at": "2026-06-06T05:35:47.960Z",
+        "status": "blocked"
+    }
+},
+{
+    "model": "guestbook.guestbook",
+    "pk": 3,
+    "fields": {
+        "author_name": "author 3",
+        "author_email": "author_3@gmail.com",
+        "text": "text 3",
+        "created_at": "2026-06-06T05:36:03.822Z",
+        "updated_at": "2026-06-06T05:36:03.822Z",
+        "status": "active"
+    }
+},
+{
+    "model": "guestbook.guestbook",
+    "pk": 4,
+    "fields": {
+        "author_name": "author 4",
+        "author_email": "author_4@gmail.com",
+        "text": "text 4",
+        "created_at": "2026-06-06T05:36:17.211Z",
+        "updated_at": "2026-06-06T05:36:17.211Z",
+        "status": "active"
+    }
+},
+{
+    "model": "guestbook.guestbook",
+    "pk": 5,
+    "fields": {
+        "author_name": "author 5",
+        "author_email": "author_5@gmail.com",
+        "text": "text 5",
+        "created_at": "2026-06-06T05:36:36.822Z",
+        "updated_at": "2026-06-06T05:36:36.822Z",
+        "status": "active"
+    }
+},
+{
+    "model": "guestbook.guestbook",
+    "pk": 6,
+    "fields": {
+        "author_name": "author 6",
+        "author_email": "author_6@gmail.com",
+        "text": "text 6",
+        "created_at": "2026-06-06T05:36:49.076Z",
+        "updated_at": "2026-06-06T05:36:49.076Z",
+        "status": "active"
+    }
+}
+]

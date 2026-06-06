@@ -11,6 +11,14 @@
         <a href="{% url 'guestbook_list' %}" class="navbar-brand">
             GuestBook
         </a>
+
+        <form method="get">
+            {{ form.author_name }}
+            <button class="btn btn-primary">
+                Найти
+            </button>
+        </form>
+
         <a href="{% url 'guestbook_create' %}" class="btn btn-light">
             Добавить гостя
         </a>

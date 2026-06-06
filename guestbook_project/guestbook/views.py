@@ -1,6 +1,6 @@
 from django.shortcuts import render, redirect, get_object_or_404
 from .models import GuestBook
-from .forms import GuestBookForm
+from .forms import GuestBookForm, SearchForm
 
 def guestbook_list(request):
     entries = GuestBook.objects.filter(
@@ -64,3 +64,32 @@ def guestbook_delete(request, id):
         'entry': entry,
         'error': error
     })
+
+def guestbook_list(request):
+
+    form = SearchForm(request.GET)
+
+    entries = GuestBook.objects.filter(
+        status='active'
+    ).order_by('-created_at')
+
+    if form.is_valid():
+        author_name = form.cleaned_data.get(
+            'author_name'
+        )
+
+        if author_name:
+            entries = entries.filter(
+                author_name__icontains=author_name
+            )
+
+    context = {
+        'entries': entries,
+        'form': form
+    }
+
+    return render(
+        request,
+        'guestbook_list.html',
+        context
+    )

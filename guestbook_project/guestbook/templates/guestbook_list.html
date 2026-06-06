@@ -2,15 +2,11 @@
 
 {% block content %}
 
-<h1 class="mb-4">
-    Гостевая книга
-</h1>
+<h1>Гостевая книга</h1>
 
 {% for entry in entries %}
-
 <div class="card mb-3">
     <div class="card-body">
-
         <h5>
             {{ entry.author_name }}
             ({{ entry.author_email }})
@@ -18,23 +14,15 @@
             <a href="#">
                 <i class="fa-solid fa-pen"></i>
             </a>
-
             <a href="#">
                 <i class="fa-solid fa-trash"></i>
             </a>
         </h5>
-
-        <p>
-            {{ entry.text }}
-        </p>
-
+        <p>{{ entry.text }}</p>
     </div>
 </div>
-
 {% empty %}
-
-<p>Записей пока нет.</p>
-
+<p>Записей пока нет</p>
 {% endfor %}
 
 {% endblock %}

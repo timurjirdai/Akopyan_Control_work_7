@@ -1,7 +1,6 @@
 from django.db import models
 
 class GuestBook(models.Model):
-
     STATUS_CHOICES = [
         ('active', 'Активно'),
         ('blocked', 'Заблокировано'),

@@ -46,3 +46,21 @@ def guestbook_edit(request, id):
     return render(request, 'entry_form.html', {
         'form': form
     })
+
+def guestbook_delete(request, id):
+    entry = get_object_or_404(GuestBook, id=id)
+    error = None
+
+    if request.method == 'POST':
+        email = request.POST.get('email')
+
+        if email == entry.author_email:
+            entry.delete()
+            return redirect('guestbook_list')
+        else:
+            error = "Email введён неверно!"
+
+    return render(request, 'guestbook_delete.html', {
+        'entry': entry,
+        'error': error
+    })

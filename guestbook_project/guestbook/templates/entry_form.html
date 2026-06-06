@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>Добавить запись</h1>
+
+<form method="post">
+    {% csrf_token %}
+
+    {{ form.non_field_errors }}
+
+    <div class="mb-2">
+        {{ form.author_name.label }}
+        {{ form.author_name }}
+        {{ form.author_name.errors }}
+    </div>
+
+    <div class="mb-2">
+        {{ form.author_email.label }}
+        {{ form.author_email }}
+        {{ form.author_email.errors }}
+    </div>
+
+    <div class="mb-2">
+        {{ form.text.label }}
+        {{ form.text }}
+        {{ form.text.errors }}
+    </div>
+
+    <button type="submit" class="btn btn-success">
+        Добавить
+    </button>
+
+</form>
+
+{% endblock %}
